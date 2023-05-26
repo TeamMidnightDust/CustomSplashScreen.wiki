@@ -9,10 +9,10 @@ Images can be changed in the .minecraft/config/customsplashscreen/ directory.
 Putting images in the .minecraft/config/customsplashscreen/backgrounds/ directory will randomly select one at startup. 
 
 ## Examples  
-Bedrock  
+Bedrock: 
+[splash_screen_bedrock.zip](https://github.com/TeamMidnightDust/CustomSplashScreen/files/11579663/splash_screen_bedrock.zip)  
 ![Bedrock Splash Screen](https://i.imgur.com/lClB59k.jpg)  
-[splash_screen_bedrock.zip](https://github.com/TeamMidnightDust/CustomSplashScreen/files/11579663/splash_screen_bedrock.zip)
 
-Promo Art  
+Random Promo Art Backgrounds:
+[splash_screen_promo_art.zip](https://github.com/TeamMidnightDust/CustomSplashScreen/files/11579669/splash_screen_promo_art.zip)  
 ![Promo Art Splash Screen](https://i.imgur.com/hth0niH.jpg)  
-[splash_screen_promo_art.zip](https://github.com/TeamMidnightDust/CustomSplashScreen/files/11579669/splash_screen_promo_art.zip)
