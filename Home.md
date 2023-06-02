@@ -1,6 +1,18 @@
-This wiki page lists some pre-made splash screen designs.  
-[All Of Fabric 3 Design](https://drive.google.com/file/d/1ilNKZfeL7xFhGZ9GOAruKIFlVteMAgvG/view?usp=sharing)  
-![All Of Fabric 3 Design](https://i.imgur.com/Yhl3kA0.png)  
-[Origin Realms Design](https://drive.google.com/file/d/1ONAH9wR-JbiMBM7_ORF72eT23nXEWUls/view?usp=sharing)  
-![Origin Realms Design](https://media.discordapp.net/attachments/800825909628108800/801878925193642004/Screenshot_2021-01-21_191922.png)
+![](https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FJBpn7RX%2Fcustomsplashscreen-banner.png)  
+# Wiki  
 
+CustomSplashScreen 2.0.0 changed many things about the config.
+Thus, it's incompatible with prior versions.
+
+Config can be accessed via ModMenu or MidnightLib's config overwiew, everything there is pretty self-explainatory.  
+Images can be changed in the .minecraft/config/customsplashscreen/ directory.  
+Putting images in the .minecraft/config/customsplashscreen/backgrounds/ directory will randomly select one at startup. 
+
+## Examples  
+Bedrock: 
+[splash_screen_bedrock.zip](https://github.com/TeamMidnightDust/CustomSplashScreen/files/11637318/splash_screen_bedrock.zip)
+![Bedrock Splash Screen](https://i.imgur.com/lClB59k.jpg)  
+
+Random Promo Art Backgrounds:
+[splash_screen_promo_art.zip](https://github.com/TeamMidnightDust/CustomSplashScreen/files/11637314/splash_screen_promo_art.zip)
+![Promo Art Splash Screen](https://i.imgur.com/hth0niH.jpg)  
